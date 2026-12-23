@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#F4EFE6">
+<title>하숑하숑 예약 페이지로 이동 중…</title>
+<meta http-equiv="refresh" content="1;url=https://m.place.naver.com/place/1268929867/ticket">
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: #F4EFE6;
+    color: #2B2A26;
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    text-align: center;
+  }
+  main { max-width: 320px; }
+  .kicker { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: #6B7A5E; }
+  h1 { margin: 0 0 14px; font-size: 30px; font-weight: 800; letter-spacing: -.02em; color: #3E3A32; }
+  .msg { margin: 0 0 20px; font-size: 15px; line-height: 1.5; color: #57534A; }
+  .go {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 0 22px;
+    border-radius: 999px; background: #6E8562; color: #FFFFFF;
+    font-size: 15px; font-weight: 700; text-decoration: none;
+  }
+  .dots { margin-top: 22px; display: inline-flex; gap: 5px; }
+  .dots i { width: 6px; height: 6px; border-radius: 50%; background: #B9C4AE; animation: b 1s infinite ease-in-out; }
+  .dots i:nth-child(2) { animation-delay: .15s; }
+  .dots i:nth-child(3) { animation-delay: .3s; }
+  @keyframes b { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .dots i { animation: none; opacity: .6; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">파주 프라이빗 단독 대관 키즈카페</p>
+  <h1>하숑하숑</h1>
+  <p class="msg">네이버 예약 페이지로<br>이동 중입니다…</p>
+  <a class="go" href="https://m.place.naver.com/place/1268929867/ticket">바로 이동</a>
+  <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+</main>
+<script>
+(function () {
+  var DEST = 'https://m.place.naver.com/place/1268929867/ticket';
+  var EVENT = 'hashong-ig-click';
+  var TITLE = '하숑하숑 예약 링크 · 인스타그램';
+  var GC = 'https://hashong.goatcounter.com/count';
+  var went = false;
+  function go() { if (went) return; went = true; window.location.replace(DEST); }
+
+  /* GoatCounter 이벤트 비콘 (count.js와 같은 요청 형식) */
+  try {
+    var url = GC + '?p=' + encodeURIComponent(EVENT) +
+      '&e=true' +
+      '&t=' + encodeURIComponent(TITLE) +
+      '&r=' + encodeURIComponent(document.referrer || '') +
+      '&s=' + (window.screen ? screen.width : 0) +
+      '&rnd=' + Math.random().toString(36).slice(2, 7);
+    var queued = false;
+    if (navigator.sendBeacon) queued = navigator.sendBeacon(url);
+    if (!queued && window.fetch) {
+      fetch(url, { method: 'GET', mode: 'no-cors', keepalive: true, cache: 'no-store' }).catch(function () {});
+    }
+  } catch (e) {}
+
+  /* 비콘을 보낸 뒤 150ms 안에 바로 이동 (최대 400ms 안전장치) */
+  setTimeout(go, 150);
+  setTimeout(go, 400);
+})();
+</script>
+</body>
+</html>
