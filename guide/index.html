@@ -110,7 +110,7 @@ body.has-tabbar .page{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
 .linkbtn.copied{color:var(--wood)}
 .kakao-cta.copied{background:var(--kakao-press)}
 
-/* ---------- 홈: 7개 메뉴 버튼 ---------- */
+/* ---------- 홈: 8개 메뉴 버튼 (2열×4행) ---------- */
 .hub{padding:16px 16px 0}
 .hub-cap{font-size:13px;font-weight:700;color:var(--sage);letter-spacing:-0.01em;display:flex;align-items:center;gap:6px}
 .hub-cap::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--sage)}
@@ -131,6 +131,7 @@ body.has-tabbar .page{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
 .tile-ic.t-gift{background:#FCE5D6}
 .tile-ic.t-phone{background:#E1EBDF}
 .tile-ic.t-q{background:#F6E9C8}
+.tile-ic.t-jar{background:#F3E2D0}
 .tile-tx{min-width:0;display:flex;flex-direction:column;gap:1px}
 .tile-tx b{font-size:14px;font-weight:800;letter-spacing:-0.03em;line-height:1.25;color:var(--char)}
 .tile-tx small{font-size:11px;font-weight:500;line-height:1.35;color:var(--muted);letter-spacing:-0.01em}
@@ -415,7 +416,7 @@ body.has-tabbar .toast{bottom:calc(78px + env(safe-area-inset-bottom))}
   .linkbtn{font-size:12.5px}
   .hub{padding:20px 0 0}
   .hub-cap{font-size:13.5px}
-  .menu-grid{grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+  .menu-grid{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:10px}
   .tile{min-height:74px;padding:11px 14px;gap:11px}
   .tile-ic{flex:0 0 40px;width:40px;height:40px;font-size:20px;border-radius:13px}
   .tile-tx b{font-size:15.5px}
@@ -585,11 +586,17 @@ body.has-tabbar .toast{bottom:calc(78px + env(safe-area-inset-bottom))}
             <span class="tile-tx"><b>예약&amp;문의</b><small>예약·카톡·전화·인스타</small></span>
           </button>
 
-          <button type="button" class="tile tile-wide" data-go="faq">
+          <button type="button" class="tile" data-go="faq">
             <span class="tile-ic t-q" aria-hidden="true">❓</span>
             <span class="tile-tx"><b>Q&amp;A</b><small>자주 묻는 질문 8가지</small></span>
             <span class="tile-arrow" aria-hidden="true">›</span>
           </button>
+
+          <a class="tile" href="https://naver.me/GKIpeYeG" target="_blank" rel="noopener noreferrer">
+            <span class="tile-ic t-jar" aria-hidden="true">⚱️</span>
+            <span class="tile-tx"><b>항아리 바베큐 하는 법</b><small>항아리 바베큐 사용 안내</small></span>
+            <span class="tile-arrow" aria-hidden="true">›</span>
+          </a>
 
         </div>
       </div>
@@ -768,6 +775,11 @@ body.has-tabbar .toast{bottom:calc(78px + env(safe-area-inset-bottom))}
             <span class="pill">옵션</span>바베큐 20,000원 · 항아리 바베큐 20,000원<br>
             <span class="muted">숯·그릴·장갑·집게·가위 포함 · 취사는 야외에서만, 실내 취사는 안 돼요.</span>
           </p>
+          <div class="btn-row" style="grid-template-columns:1fr">
+            <a class="btn" href="https://naver.me/GKIpeYeG" target="_blank" rel="noopener noreferrer">
+              <span aria-hidden="true">⚱️</span><span>항아리 바베큐 하는 법 보기</span>
+            </a>
+          </div>
         </article>
 
         <!-- 추천 연령 -->
@@ -854,6 +866,11 @@ body.has-tabbar .toast{bottom:calc(78px + env(safe-area-inset-bottom))}
         </div>
         <p class="card-lead"><b>바베큐 · 항아리 바베큐</b> 각 20,000원<span class="muted"> (숯·그릴·장갑·집게·가위 포함)</span></p>
         <p class="fine">취사는 야외에서만 가능하고, 실내 취사는 안 돼요.</p>
+        <div class="btn-row" style="grid-template-columns:1fr">
+          <a class="btn" href="https://naver.me/GKIpeYeG" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">⚱️</span><span>항아리 바베큐 하는 법 보기</span>
+          </a>
+        </div>
       </article>
 
       <p class="event-note">새 혜택이 생기면 <a href="https://www.instagram.com/hashonghashong" target="_blank" rel="noopener">인스타그램 @hashonghashong</a>에서 가장 먼저 안내드려요.</p>
